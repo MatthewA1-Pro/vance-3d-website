@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+
+  <!-- Enhanced Mobile Viewport Settings -->
+  <meta name="viewport"
+    content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes, viewport-fit=cover" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+
+  <!-- Theme Colors -->
+  <meta name="theme-color" content="#000000" />
+  <meta name="msapplication-navbutton-color" content="#000000" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="#000000" />
+
+  <!-- SEO Meta Tags -->
+  <meta name="description"
+    content="VANCEVERSE - The digital evolution of the vice presidency. Experience the 3D journey through the White House takeover." />
+  <meta name="keywords" content="VANCEVERSE, JD Vwance, memecoin, crypto, 3D experience, Solana" />
+  <meta name="author" content="VANCEVERSE" />
+
+  <!-- Open Graph / Social Media -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="VANCEVERSE | THE TAKEOVER" />
+  <meta property="og:description"
+    content="The digital evolution of the vice presidency. Secure the narrative. Secure the future." />
+  <meta property="og:site_name" content="VANCEVERSE" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="VANCEVERSE | THE TAKEOVER" />
+  <meta name="twitter:description"
+    content="The digital evolution of the vice presidency. Secure the narrative. Secure the future." />
+
+  <title>VANCEVERSE | THE TAKEOVER</title>
+
+  <!-- Preconnect for Performance -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="dns-prefetch" href="https://fonts.googleapis.com">
+
+  <!-- Fonts with Display Swap for Performance -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;700&family=Space+Grotesk:wght@300;400;700&display=swap"
+    rel="stylesheet">
+
+  <script type="module" crossorigin src="./assets/index-B9jo66W2.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-Ceq01cuZ.css">
+</head>
+
+<body>
+  <div id="app">
+    <canvas id="experience-canvas"></canvas>
+
+    <div id="overlay">
+      <!-- DIMENSION MEASUREMENTS (Intro only) -->
+      <section id="dimensions" class="dimensions-overlay hidden">
+        <div class="dimension-line dim-height">
+          <div class="dim-label">HEIGHT</div>
+          <div class="dim-value">
+            <span class="dim-number">1.85</span>
+            <span class="dim-unit">m</span>
+          </div>
+          <div class="dim-bar"></div>
+        </div>
+        <div class="dimension-line dim-width">
+          <div class="dim-label">WIDTH</div>
+          <div class="dim-value">
+            <span class="dim-number">0.62</span>
+            <span class="dim-unit">m</span>
+          </div>
+          <div class="dim-bar"></div>
+        </div>
+        <div class="dimension-line dim-depth">
+          <div class="dim-label">DEPTH</div>
+          <div class="dim-value">
+            <span class="dim-number">0.48</span>
+            <span class="dim-unit">m</span>
+          </div>
+          <div class="dim-bar"></div>
+        </div>
+        <div class="scan-line"></div>
+      </section>
+
+      <!-- HERO HUD OVERLAY -->
+      <section id="hero-hud" class="hero-hud">
+        <div class="hud-line hud-top-right">
+          <span class="hud-label">IDENTITY:</span>
+          <span class="hud-value">JD Vwance</span>
+        </div>
+        <div class="hud-line hud-mid-right">
+          <span class="hud-label">STATUS:</span>
+          <span class="hud-value hud-blink">INITIALIZING...</span>
+        </div>
+        <div class="hud-line hud-bottom-right">
+          <span class="hud-label">LOCATION:</span>
+          <span class="hud-value">HERO_FOCUS</span>
+        </div>
+        <div class="hud-line hud-bottom-left">
+          <span class="hud-label">STAGE:</span>
+          <span class="hud-value">01</span>
+        </div>
+      </section>
+
+      <!-- ROOM 1: OVAL OFFICE -->
+      <section id="room-1" class="room hidden">
+        <div class="glass-panel">
+          <h2 class="accent-text">OVAL OFFICE</h2>
+          <div class="button-group">
+            <a href="https://jup.ag/swap/SOL-VANCE" target="_blank" rel="noopener noreferrer"
+              class="cta-btn primary">BUY NOW</a>
+            <div class="secondary-btns">
+              <a href="https://x.com/Vwanceverse" target="_blank" rel="noopener noreferrer" class="cta-btn secondary">X
+                ACC</a>
+              <a href="https://dexscreener.com/solana/vance" target="_blank" rel="noopener noreferrer"
+                class="cta-btn secondary">CHART</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ROOM 2: MISSION -->
+      <section id="room-2" class="room hidden">
+        <div class="minimal-content">
+          <h2 class="accent-text">THE MISSION</h2>
+          <p class="about-text">The digital evolution of the vice presidency. Secure the narrative. Secure the future.
+          </p>
+          <div class="ca-box" onclick="navigator.clipboard.writeText('FAVLKeXf2jgyWQLrUEMvBpNrWVpTmpuy5HqzqHXVbonk')">
+            <span class="label">CA:</span>
+            <span class="address">FAVLKeXf...vbonk</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ROOM 3: MEMES & SOCIALS -->
+      <section id="room-3" class="room hidden">
+        <div class="minimal-content bottom-label">
+          <h2 class="accent-text">VANCE MEMES</h2>
+          <div class="button-group row">
+            <a href="https://x.com/Vwanceverse" target="_blank" rel="noopener noreferrer"
+              class="cta-btn secondary">X</a>
+            <a href="https://www.tiktok.com/@vwanceverse" target="_blank" rel="noopener noreferrer"
+              class="cta-btn secondary">TIKTOK</a>
+            <a href="https://www.instagram.com/vwanceverse/" target="_blank" rel="noopener noreferrer"
+              class="cta-btn secondary">INSTAGRAM</a>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <div id="loader">
+      <div class="loader-inner">
+        <div class="loader-visual"></div>
+        <div class="loader-text">INITIALIZING SEQUENCE</div>
+        <div class="loader-bar-container">
+          <div class="loader-bar"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="scroll-notifier">
+      <div class="scroll-line"></div>
+      <span id="scroll-text">SCROLL TO ASCEND</span>
+    </div>
+  </div>
+</body>
+
+</html>
